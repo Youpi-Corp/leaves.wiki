@@ -72,7 +72,7 @@ export default WidgetFactory;
 Widgets can be statically defined in a React component.
 
 ```tsx
-import React, { useState } from 'react'; import WidgetFactory from './widgets/WidgetFactory';  const Page: React.FC = () => {   const [widgets] = useState([     {       type: 'TextWidget',       info: { label: 'Text Example', text: 'Hello World!', color: '#ff6347' },     },     {       type: 'ImageWidget',       info: { label: 'Image Example', imageUrl: 'https://example.com/image.jpg', color: '#f0f0f0' },     },   ]);    return (     <div>       {widgets.map((widget, index) => (         <div key={index}>{WidgetFactory(widget.type, widget.info)}</div>       ))}     </div>   ); };  export default Page;`
+import React, { useState } from 'react'; import WidgetFactory from './widgets/WidgetFactory';  const Page: React.FC = () => {   const [widgets] = useState([     {       type: 'TextWidget',       info: { label: 'Text Example', text: 'Hello World!', color: '#ff6347' },     },     {       type: 'ImageWidget',       info: { label: 'Image Example', imageUrl: 'https://example.com/image.jpg', color: '#f0f0f0' },     },   ]);    return (     <div>       {widgets.map((widget, index) => (         <div key={index}>{WidgetFactory(widget.type, widget.info)}</div>       ))}     </div>   ); };  export default Page;
 ```
 
 ### Loading Widgets from JSON
@@ -83,7 +83,7 @@ You can load widgets dynamically from a JSON file or API.
 
 ```json
 
-[   {     "type": "TextWidget",     "info": {       "label": "Dynamic Text",       "text": "This widget was loaded from JSON.",       "color": "#00aaff"     }   },   {     "type": "ImageWidget",     "info": {       "label": "Dynamic Image",       "imageUrl": "https://example.com/image2.jpg",       "color": "#abcdef"     }   } ]`
+[   {     "type": "TextWidget",     "info": {       "label": "Dynamic Text",       "text": "This widget was loaded from JSON.",       "color": "#00aaff"     }   },   {     "type": "ImageWidget",     "info": {       "label": "Dynamic Image",       "imageUrl": "https://example.com/image2.jpg",       "color": "#abcdef"     }   } ]
 
 ```
 
