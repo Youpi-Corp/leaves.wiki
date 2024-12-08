@@ -63,7 +63,7 @@ const WidgetFactory = (type: string, info: any) => {
 };
 
 export default WidgetFactory;
-````
+```
 
 ## **Usage**
 
